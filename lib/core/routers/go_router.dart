@@ -35,7 +35,7 @@ class Routers {
   static const  String connectwithusscreen = '/connectwithusscreen';
 
   static final GoRouter routes = GoRouter(
-   initialLocation: navbarscreen,
+   initialLocation: mapaddressingscreen,
     routes: [
       GoRoute(
         path: login,

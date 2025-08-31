@@ -1,8 +1,15 @@
+import 'dart:convert';
+
 import 'package:fizz/core/consts/const_colors.dart';
+import 'package:fizz/core/consts/const_fonts.dart';
 import 'package:flutter/material.dart';
+import 'package:google_maps_flutter/google_maps_flutter.dart';
 
 class AddressCard extends StatelessWidget {
-  const AddressCard({super.key});
+  const AddressCard({super.key, this.location, this.address});
+
+  final LatLng? location;
+  final String? address;
 
   @override
   Widget build(BuildContext context) {
@@ -29,23 +36,15 @@ class AddressCard extends StatelessWidget {
           Column(
             crossAxisAlignment: CrossAxisAlignment.end,
             children: [
-              const Text(
-                'شارع معتز الدين علي صالح',
-                style: TextStyle(
-                  fontSize: 18,
-                  fontWeight: FontWeight.bold,
-                  fontFamily: 'Cairo',
-                ),
+               Text(
+                address ?? 'something wrong',
+                style: ConstFonts.sstnormalblack16,
                 textDirection: TextDirection.rtl,
               ),
               const SizedBox(height: 4),
-              const Text(
-                'الدور الرابع، شقة 2 امام الاسانسير',
-                style: TextStyle(
-                  fontSize: 16,
-                  color: Colors.black87,
-                  fontFamily: 'Cairo',
-                ),
+               Text(
+                latin1.name,
+                style:ConstFonts.sstnormalblack16,
                 textDirection: TextDirection.rtl,
               ),
             ],

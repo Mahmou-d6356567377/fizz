@@ -3,6 +3,13 @@
         android:label="fizz"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+    
+
+        <!-- Add this meta-data tag for Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBnwBzLrpcFsg31Ydigi73X7oL_L05hJB0"/>
+            
         <activity
             android:name=".MainActivity"
             android:exported="true"
